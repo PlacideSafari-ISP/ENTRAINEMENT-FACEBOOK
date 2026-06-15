@@ -1,0 +1,106 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(./Police/Montserrat-Bold.ttf);
+    src: url(./Police/Montserrat-Regular.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+    margin: 100px 0px;
+    font-family: "Montserrat";
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header .logo{
+    font-size: 25px;
+    font-weight: bold;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    margin-top: 30px;
+    width: 300px;
+}
+.main .part1, .main .part2{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.main .part1 input{
+    margin-bottom: 5px;
+    padding: 10px;
+    background-color: blanchedalmond;
+    border-style: none;
+    border-radius: 5px;
+}
+.main .part1 input:active{
+    border-style: none;
+
+}
+.main .part2 button{
+    margin-top: 20px;
+    background-color: blue;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 7px;
+    border-style: none;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.main .part2 a{
+    margin-top: 15px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    color: #2424f7;
+}
+hr{
+    display: inline-block;
+    width:  44.5%;
+    margin-top: 30px;
+    border: solid 1px #9b9999 ;
+}
+#hr1{
+    margin-right:8px ;
+}
+#hr2{
+    margin-left: 8px;
+}
+.main .part4{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.main .part4 button{
+    padding: 8px;
+    color:#fff;
+    font-weight: bold;
+    background-color: #30c503;
+    font-size: 15px;
+    border-style: none;
+    border-radius: 1px;
+    cursor: pointer;
+}
+.footer{
+    margin-top: 150px;
+}
+.footer .links{
+    display: flex;
+}
+.footer .links a{
+    text-decoration: none;
+    color: inherit;
+    margin-right: 8px;
+}
+.footer .foot{
+    text-align: center;
+    color: gray;
+    margin-top: 20px;
+}
